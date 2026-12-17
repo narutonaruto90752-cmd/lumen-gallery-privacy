@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Lumen Gallery</title>
+  <style>
+    :root {
+      --bg: #0a0d12;
+      --surface: #121721;
+      --surface-alt: #1a2130;
+      --border: #2b3548;
+      --text: #e9eef5;
+      --text-muted: #98a5ba;
+      --accent: #e5a93c;
+      --accent-bg: rgba(229, 169, 60, 0.14);
+      --warn-bg: rgba(229, 169, 60, 0.18);
+      --warn-border: rgba(229, 169, 60, 0.55);
+      --link: #f4c86a;
+    }
+
+    @media (prefers-color-scheme: light) {
+      :root {
+        --bg: #f6f8fb;
+        --surface: #ffffff;
+        --surface-alt: #eef2f8;
+        --border: #d7e0ec;
+        --text: #11161f;
+        --text-muted: #526074;
+        --accent: #b57a16;
+        --accent-bg: #fff4df;
+        --warn-bg: #fff3cd;
+        --warn-border: #d99b26;
+        --link: #9a640a;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .page-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 24px 16px 56px;
+    }
+
+    header.hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 24px 20px;
+      margin-bottom: 20px;
+    }
+
+    .brand-pill {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-bg);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(1.6rem, 3.6vw, 2.1rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      margin-top: 14px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      font-size: 14px;
+      color: var(--text-muted);
+    }
+
+    .meta-row strong {
+      color: var(--text);
+    }
+
+    .placeholder {
+      display: inline-block;
+      background: var(--warn-bg);
+      border: 1px dashed var(--warn-border);
+      color: var(--accent);
+      font-weight: 600;
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+    }
+
+    nav.toc {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin-bottom: 20px;
+    }
+
+    nav.toc h2 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+    }
+
+    nav.toc ul {
+      margin: 0;
+      padding-left: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 6px 16px;
+    }
+
+    section.card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+
+    section.card h2 {
+      margin: 0 0 12px;
+      font-size: 1.2rem;
+      color: var(--accent);
+      line-height: 1.35;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border-left: 3px solid var(--accent);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin: 12px 0;
+      font-size: 15px;
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.88em;
+      background: var(--surface-alt);
+      padding: 1px 5px;
+      border-radius: 5px;
+      word-break: break-word;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    footer {
+      margin-top: 24px;
+      text-align: center;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    @media (min-width: 640px) {
+      .page-wrap {
+        padding: 36px 24px 64px;
+      }
+
+      header.hero,
+      section.card {
+        padding: 26px 28px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page-wrap">
+    <header class="hero">
+      <span class="brand-pill">Lumen Gallery</span>
+      <h1>Privacy Policy</h1>
+      <p>
+        This Privacy Policy explains how <strong>Lumen Gallery</strong> (&ldquo;Lumen&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;the app&rdquo;) accesses, processes, stores, and handles information on your Android device, as well as data handled by integrated third-party advertising and consent SDKs.
+      </p>
+      <div class="meta-grid">
+        <div class="meta-row">
+          <strong>Effective Date:</strong>
+          <span class="placeholder">[INSERT EFFECTIVE DATE BEFORE PUBLICATION]</span>
+        </div>
+        <div class="meta-row">
+          <strong>Developer / Contact:</strong>
+          <span class="placeholder">[INSERT DEVELOPER OR COMPANY NAME]</span>
+          (<span class="placeholder">[INSERT CONTACT EMAIL]</span>)
+        </div>
+        <div class="meta-row">
+          <strong>Application Package ID:</strong>
+          <code>com.aistudio.lumengallery.vqtxmk</code>
+        </div>
+        <div class="meta-row">
+          <strong>Public Policy URL:</strong>
+          <span class="placeholder">[INSERT PUBLIC PRIVACY POLICY URL]</span>
+        </div>
+      </div>
+    </header>
+
+    <nav class="toc" aria-label="Table of Contents">
+      <h2>Contents</h2>
+      <ul>
+        <li><a href="#overview">1. Overview</a></li>
+        <li><a href="#local-data">2. Local Media, Preferences &amp; Private Vault</a></li>
+        <li><a href="#user-sharing">3. Sharing Initiated by You</a></li>
+        <li><a href="#advertising">4. Advertising, Consent &amp; Third-Party SDKs</a></li>
+        <li><a href="#permissions">5. Android Permissions Used</a></li>
+        <li><a href="#retention">6. Data Retention &amp; Deletion</a></li>
+        <li><a href="#rights">7. Privacy Rights &amp; Consent Choices</a></li>
+        <li><a href="#children">8. Children&rsquo;s Privacy</a></li>
+        <li><a href="#changes">9. Changes &amp; Contact</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section class="card" id="overview">
+        <h2>1. Overview</h2>
+        <p>
+          Lumen Gallery is an offline-first Android photo and video gallery application.
+          Lumen Gallery does <strong>not</strong> require user account registration, does <strong>not</strong> provide cloud photo or video backup, and does <strong>not</strong> operate any developer-owned backend servers.
+        </p>
+        <p>
+          Your photos, videos, custom albums, photo edits, Recently Deleted items, and Private Vault files are processed and stored <strong>locally on your device</strong>.
+        </p>
+      </section>
+
+      <section class="card" id="local-data">
+        <h2>2. Local Media, Preferences &amp; Private Vault Security</h2>
+        <p>
+          To provide core gallery functionality, Lumen Gallery accesses and stores the following data <strong>strictly on your device</strong>:
+        </p>
+        <ul>
+          <li>
+            <strong>Photos and Videos (<code>MediaStore</code> and Android Photo Picker):</strong>
+            File URIs, display names, MIME types, image/video dimensions, video duration, file size, folder/album names, relative storage paths, and media timestamps (<code>DATE_ADDED</code> / <code>DATE_TAKEN</code>). Used to display date-grouped photo and video timelines, full-screen viewing, video playback, album organization, local search filtering, and device storage statistics.
+          </li>
+          <li>
+            <strong>Photo Edits:</strong>
+            When you crop, rotate, adjust brightness/contrast, or apply filters in Photo Studio, Lumen saves a new copy to your device (<code>Pictures/Lumen</code>) without modifying or overwriting the original photo.
+          </li>
+          <li>
+            <strong>App Preferences &amp; Vault PIN Security (<code>DataStore</code>):</strong>
+            Theme mode, grid column density, sort order, media badge display preference, ad banner preference, failed PIN attempt counters, lockout timestamps, and a locally salted PBKDF2 cryptographic hash (<code>PBKDF2WithHmacSHA256</code> on Android 8.0+ / <code>PBKDF2WithHmacSHA1</code> on Android 7.0&ndash;7.1) of your Private Vault PIN. Your plaintext PIN is never stored.
+          </li>
+          <li>
+            <strong>Local Organization Metadata (<code>Room</code> database <code>lumen_gallery.db</code>):</strong>
+            Custom album titles, album cover selections, album-to-media associations, imported Android Photo Picker URI references, and metadata for items moved into the Private Vault or Recently Deleted sections.
+          </li>
+          <li>
+            <strong>Private Vault &amp; Recently Deleted Storage:</strong>
+            Items moved into the Private Vault (<code>private_vault/</code>) or Recently Deleted (<code>trash_vault/</code>) are copied into Lumen&rsquo;s app-private internal storage directories marked with <code>.nomedia</code> files so Android&rsquo;s public media scanner does not index them in regular gallery listings. Lumen also applies <code>FLAG_SECURE</code> on the Private Vault screen to block screenshots and Recents preview thumbnails.
+          </li>
+        </ul>
+        <div class="callout">
+          <strong>Private Vault Encryption &amp; Backup Disclosure:</strong>
+          Files stored inside <code>private_vault/</code> are isolated by Android&rsquo;s application sandbox, <code>.nomedia</code> exclusion, <code>FLAG_SECURE</code>, and the PBKDF2-hashed PIN screen; <strong>individual media file bytes inside <code>private_vault/</code> are not separately encrypted with per-file cryptographic encryption on disk</strong>. Automatic cloud backup is disabled (<code>android:allowBackup="false"</code>), so your Private Vault files and PIN hash are not automatically backed up to cloud storage by the app. If you forget your Private Vault PIN, resetting the PIN permanently deletes all Private Vault files on your device.
+        </div>
+        <p>
+          <strong>We do not upload, transmit, sell, or share your photos, videos, albums, or Private Vault contents to any remote server.</strong>
+        </p>
+      </section>
+
+      <section class="card" id="user-sharing">
+        <h2>3. Sharing Initiated by You</h2>
+        <p>
+          When you explicitly tap <strong>Share</strong> on a photo or video, Lumen Gallery invokes Android&rsquo;s system share sheet (<code>ACTION_SEND</code> / <code>ACTION_SEND_MULTIPLE</code>) and grants temporary URI read permission only to the target application you select.
+        </p>
+      </section>
+
+      <section class="card" id="advertising">
+        <h2>4. Advertising, Consent &amp; Third-Party SDKs</h2>
+        <p>
+          Lumen Gallery integrates the <strong>Google Mobile Ads SDK</strong> (<code>com.google.android.gms:play-services-ads</code>) and the <strong>Google User Messaging Platform (UMP) SDK</strong> (<code>com.google.android.ump:user-messaging-platform</code>) to display non-intrusive banner and native ads strictly in the <strong>Library</strong> and <strong>Settings</strong> sections. Ads are never placed in the photo viewer, video player, photo editor, or Private Vault.
+        </p>
+        <ul>
+          <li>
+            <strong>Offline Behavior:</strong> When your device is offline, ad requests are paused automatically and all gallery features remain fully functional without internet access.
+          </li>
+          <li>
+            <strong>Data Handled by Google Mobile Ads &amp; UMP (When Online):</strong> Depending on your region, consent status, and Google Play services settings, the Google Mobile Ads SDK and UMP SDK may collect and transmit to Google over HTTPS/TLS:
+            <ul>
+              <li><strong>Device or other IDs:</strong> Android Advertising ID (<code>AD_ID</code>), App Set ID, or related advertising identifiers.</li>
+              <li><strong>Approximate location:</strong> Coarse location inferred by Google servers from your IP address (Lumen Gallery does <strong>not</strong> request GPS or Android location permissions).</li>
+              <li><strong>App interactions:</strong> Ad impressions, ad clicks, video ad views, and consent dialog interactions.</li>
+              <li><strong>Diagnostics &amp; performance data:</strong> SDK initialization telemetry and ad load error/latency diagnostics.</li>
+            </ul>
+          </li>
+          <li>
+            <strong>Current Development Mode Disclosure:</strong> When configured with <code>IS_PRODUCTION_ADS_ENABLED = false</code>, Lumen Gallery uses Google&rsquo;s official sample App ID and test ad unit IDs. Live advertising only operates if a publisher explicitly configures a production AdMob account, App ID, and live ad unit IDs.
+          </li>
+          <li>
+            <strong>Third-Party Analytics &amp; Crash Reporting:</strong> Lumen Gallery contains <strong>no</strong> third-party analytics SDKs (such as Firebase Analytics, Mixpanel, or Amplitude), <strong>no</strong> third-party crash-reporting SDKs (such as Crashlytics or Sentry), and <strong>no</strong> cloud storage SDKs.
+          </li>
+        </ul>
+        <p>
+          For details on how Google processes information through Google Mobile Ads, please review Google&rsquo;s Privacy &amp; Terms:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
+        </p>
+      </section>
+
+      <section class="card" id="permissions">
+        <h2>5. Android Permissions Used</h2>
+        <ul>
+          <li><code>READ_MEDIA_IMAGES</code> &amp; <code>READ_MEDIA_VIDEO</code> (Android 13+): Access local photos and videos on your device via <code>MediaStore</code>.</li>
+          <li><code>READ_MEDIA_VISUAL_USER_SELECTED</code> (Android 14+): Support user-selected partial photo and video access.</li>
+          <li><code>READ_EXTERNAL_STORAGE</code> (Android 7&ndash;12L) &amp; <code>WRITE_EXTERNAL_STORAGE</code> (Android 7&ndash;9 only): Read local media and save edited photo copies or restore media on older Android versions.</li>
+          <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code>: Check device connectivity and allow Google Mobile Ads and UMP SDKs to request ads and privacy consent status when online.</li>
+          <li><code>com.google.android.gms.permission.AD_ID</code> &amp; <code>ACCESS_ADSERVICES_*</code> (merged by Google Mobile Ads SDK): Advertising ID and Privacy Sandbox ad measurement/attribution APIs used by Google Mobile Ads according to your consent status.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="retention">
+        <h2>6. Data Retention &amp; Deletion</h2>
+        <p>
+          Because Lumen Gallery stores gallery metadata and Private Vault / Recently Deleted copies locally on your device with no developer-operated servers:
+        </p>
+        <ul>
+          <li>Custom albums, trash items, preferences, and Private Vault files stay on your device until you delete individual items, empty Recently Deleted, reset the Private Vault, clear app data in Android Settings, or uninstall Lumen Gallery.</li>
+          <li>Information collected or processed by Google Mobile Ads / UMP when online is governed by Google&rsquo;s retention policies.</li>
+        </ul>
+      </section>
+
+      <section class="card" id="rights">
+        <h2>7. Privacy Rights &amp; Consent Choices</h2>
+        <p>
+          Depending on your region (including the EEA/UK under GDPR or regulated US states), you have rights regarding advertising consent and personalization:
+        </p>
+        <ul>
+          <li>
+            <strong>In-App Consent Review:</strong> Where privacy options are required by region, Lumen Gallery presents a consent form via Google UMP before initializing ads and provides an <strong>Ad Privacy &amp; Consent</strong> option in <strong>Settings</strong> so you can review, update, or withdraw consent at any time.
+          </li>
+          <li>
+            <strong>In-App Ad Placement Toggle:</strong> You can disable Library and Settings ad placements using the <strong>Library &amp; Settings Ads</strong> switch inside Settings.
+          </li>
+          <li>
+            <strong>Device Advertising Controls:</strong> You can limit ad personalization or reset/delete your Advertising ID in your Android device&rsquo;s system Privacy / Google Ads settings.
+          </li>
+          <li>
+            <strong>Media Access Revocation:</strong> You can revoke or adjust photo/video permissions anytime in Android System Settings.
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="children">
+        <h2>8. Children&rsquo;s Privacy</h2>
+        <p>
+          Lumen Gallery configures <code>MAX_AD_CONTENT_RATING_G</code> on Google Mobile Ads and <code>setTagForUnderAgeOfConsent(false)</code> in UMP parameters. It is a general-audience photo and video utility application and is not directed specifically toward children under 13 (or the applicable age of digital consent in your jurisdiction).
+        </p>
+      </section>
+
+      <section class="card" id="changes">
+        <h2>9. Changes to This Policy &amp; Contact</h2>
+        <p>
+          We may update this Privacy Policy if app capabilities or integrated SDK configurations change. Any revised policy will be posted at
+          <span class="placeholder">[INSERT PUBLIC PRIVACY POLICY URL]</span> with an updated Effective Date.
+        </p>
+        <p>
+          If you have privacy questions or requests regarding Lumen Gallery, please contact
+          <span class="placeholder">[INSERT DEVELOPER OR COMPANY NAME]</span> at
+          <span class="placeholder">[INSERT CONTACT EMAIL]</span>.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      Lumen Gallery &bull; Package <code>com.aistudio.lumengallery.vqtxmk</code>
+    </footer>
+  </div>
+</body>
+</html>
